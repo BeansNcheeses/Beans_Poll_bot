@@ -1,0 +1,14 @@
+{
+  "name": "private-poll-bot",
+  "version": "1.0.0",
+  "description": "Discord private poll bot with modal answers",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^17.3.1"
+  }
+}
